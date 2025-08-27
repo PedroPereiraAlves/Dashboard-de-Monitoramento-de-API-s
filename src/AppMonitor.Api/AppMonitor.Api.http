@@ -1,0 +1,6 @@
+@AppMonitor.Api_HostAddress = http://localhost:5102
+
+GET {{AppMonitor.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

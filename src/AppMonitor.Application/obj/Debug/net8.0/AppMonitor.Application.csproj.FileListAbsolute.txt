@@ -1,0 +1,15 @@
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\bin\Debug\net8.0\AppMonitor.Application.deps.json
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\bin\Debug\net8.0\AppMonitor.Application.dll
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\bin\Debug\net8.0\AppMonitor.Application.pdb
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\bin\Debug\net8.0\AppMonitor.Domain.dll
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\bin\Debug\net8.0\AppMonitor.Domain.pdb
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonitor.Application.csproj.AssemblyReference.cache
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonitor.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonitor.Application.AssemblyInfoInputs.cache
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonitor.Application.AssemblyInfo.cs
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonitor.Application.csproj.CoreCompileInputs.cache
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonit.C6A6B3B6.Up2Date
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonitor.Application.dll
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\refint\AppMonitor.Application.dll
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\AppMonitor.Application.pdb
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Application\obj\Debug\net8.0\ref\AppMonitor.Application.dll

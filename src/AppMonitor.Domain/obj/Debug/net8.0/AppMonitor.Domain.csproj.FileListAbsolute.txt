@@ -1,0 +1,11 @@
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\bin\Debug\net8.0\AppMonitor.Domain.deps.json
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\bin\Debug\net8.0\AppMonitor.Domain.dll
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\bin\Debug\net8.0\AppMonitor.Domain.pdb
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\AppMonitor.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\AppMonitor.Domain.AssemblyInfoInputs.cache
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\AppMonitor.Domain.AssemblyInfo.cs
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\AppMonitor.Domain.csproj.CoreCompileInputs.cache
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\AppMonitor.Domain.dll
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\refint\AppMonitor.Domain.dll
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\AppMonitor.Domain.pdb
+C:\Users\PC\Pictures\material faculdade\projetos_pessoais\appMonitor\src\AppMonitor.Domain\obj\Debug\net8.0\ref\AppMonitor.Domain.dll

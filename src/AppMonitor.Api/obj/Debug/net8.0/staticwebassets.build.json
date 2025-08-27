@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "zgG0VFPOsbFKg117GuMWDzRVxDtIbq6sO2vL/MhX+1U=",
+  "Source": "AppMonitor.Api",
+  "BasePath": "_content/AppMonitor.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
